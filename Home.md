@@ -31,7 +31,7 @@ so say 10x users,
 2x use 5th gen i5, 1030 ti 1gb, 4gb ram..... = Game Playable
 rest = mix but higher than above = Game Playable.
 
-# Server will see:
+Server will see:
 
 gpu min = 1030 ti (1gb)
 
